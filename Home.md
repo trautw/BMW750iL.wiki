@@ -5,7 +5,7 @@
 | [Wartung](https://github.com/trautw/BMW750iL/wiki/Wartung) 
 | [Mehr](https://github.com/trautw/BMW750iL/wiki/Weitere-Infos) 
 
-![Biild](https://github.com/trautw/BMW750iL/blob/master/pictures/2sss0.jpg?raw=true)
+![vor Kapfflugzeug](https://github.com/trautw/BMW750iL/blob/master/pictures/20160501_175637.jpg?raw=true)
 
 ## Technische Daten
 * Baujahr: 09.1995
