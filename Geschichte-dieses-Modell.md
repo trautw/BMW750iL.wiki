@@ -1,3 +1,8 @@
+### .
+- Dachkantenspoiler 100,00
+- Folie 1300,00
+- Sommerreifen 400,00
+
 ### Bis 18.12.2013
 - Schmitti 1500,00
 - Schlüssel 300,00
