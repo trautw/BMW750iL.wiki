@@ -10,7 +10,7 @@
 ## Technische Daten
 * Baujahr: 09.1995
 * Zylinder: 12
-* Hubraum: 
+* Hubraum: 5379 cm³
 * HSN/TSN: 0005 5460007
 * Erstzulassung: 18.09.1995
 * Fahrgestellnummer: WBAGK21000DH38229
