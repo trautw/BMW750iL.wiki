@@ -1,5 +1,5 @@
 ### 3 Schrauben und 1 Unterlegblech an Achse hinten links ersetzt
-
+### Schelle links hinter Mittelschalldämpfer ersetzt
 ### 11.02.2017 
 - Neu: Keilriemen, Andruckrollen, Bundschraube am Dämpfer der Riemenscheibe, Lüfterzarge, Schlauch zum Kühler oben links
 
